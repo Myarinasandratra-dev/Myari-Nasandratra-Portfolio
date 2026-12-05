@@ -193,6 +193,10 @@ nav .c {
   gap: 6px;
   align-items: center;
 }
+h3 .web-design-color {
+    color: #e8f054 !important;
+    -webkit-text-fill-color: #e8f054 !important;
+}
 
 .lang-btn {
   font-size: 12px;
