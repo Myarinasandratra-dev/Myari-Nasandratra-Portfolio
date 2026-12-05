@@ -116,6 +116,10 @@ nav::before {
   backdrop-filter: blur(14px);
 }
 
+.highlight-web {
+    color: #E8F054 !important;
+}
+
 nav .c {
   max-width: 1140px;
   display: flex;
