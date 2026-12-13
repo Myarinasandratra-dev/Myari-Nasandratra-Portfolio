@@ -454,7 +454,7 @@ h1 em {
 
 /* ===== Cartes projet en version VERTICALE (image en haut, texte en bas) ===== */
 .pj.wide {
-  grid-column: auto; /* ne prend plus toute la ligne */
+  grid-column: span 2; /* 3 projets par ligne */
   flex-direction: column; /* vertical */
   gap: 0;
   border-top: 0;
@@ -753,7 +753,7 @@ h2 {
 /* projets */
 .pg {
   display: grid;
-  grid-template-columns: repeat(3, 1fr); /* 3 cartes côte à côte (mets 1fr 1fr pour 2) */
+  grid-template-columns: repeat(6, 1fr); /* 6 colonnes : projets = 2 col, Behance = 3 col */
   border: 1px solid var(--line);
   margin-top: 70px;
 }
@@ -819,6 +819,31 @@ h2 {
 
 .pj:last-child {
   border-right: 0;
+}
+
+/* Le 3e projet n'a plus de bordure à droite (la grille a déjà la sienne) */
+.pj.wide:nth-child(3) {
+  border-right: 0;
+}
+
+/* Cartes Behance : 2 grandes cartes sous les projets */
+.pj:not(.wide) {
+  grid-column: span 3;
+  border-top: 1px solid var(--line);
+  min-height: 0;
+}
+
+.pj:not(.wide) h3 {
+  font-size: 28px;
+  max-width: 460px;
+}
+
+.pj:not(.wide) .behance-preview {
+  max-width: 100%;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin-top: 26px;
 }
 
 .all {
@@ -1380,6 +1405,15 @@ footer .c {
   .pj {
     border-right: 0;
     border-bottom: 1px solid var(--line);
+  }
+
+  .pj.wide,
+  .pj:not(.wide) {
+    grid-column: 1 / -1;
+  }
+
+  .pj:not(.wide) h3 {
+    font-size: 22px;
   }
 
   .hp {
