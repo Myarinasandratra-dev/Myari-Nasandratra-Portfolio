@@ -43,10 +43,9 @@ window.I18N_DICT = {
   "projects.nascor.desc":
     "A digital platform that centralizes and simplifies the management of financial and interactive services.",
 
-  "projects.behance1.title":
-    "Discover more of my Web Design projects on Behance",
+  "projects.behance1.title": "Discover my other <span class='highlight-web'>UI/UX Design</span> projects on Behance",
   "projects.behance1.desc": "UI/UX Design · Web Design",
-  "projects.behance2.title": "Discover my Graphic Design projects on Behance",
+ "projects.behance2.title": "Discover my <span class='highlight-web'>Graphic Design</span> projects on Behance",
   "projects.behance2.desc": "Graphic Design · Logo · Branding",
 
   "about.label": "(02) — About",
